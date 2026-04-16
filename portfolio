@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Key Accomplishments</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; line-height: 1.6; color: #333; }
+    h1 { text-align: center; color: #2c3e50; }
+    h2 { color: #34495e; border-bottom: 2px solid #eee; padding-bottom: 8px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 12px; }
+    .highlight { font-weight: bold; color: #27ae60; }
+  </style>
+</head>
+<body>
+
+  <h1>Key Accomplishments</h1>
+  <p style="text-align:center;">[Your Name] — [Your Profession]</p>
+
+  <h2>Professional Achievements</h2>
+  <ul>
+    <li><span class="highlight">Increased sales by 35%</span> in Q3 2025 by redesigning client outreach and training the team.</li>
+    <li><span class="highlight">Led a team of 8</span> to launch a new product feature, gaining 12,000 new users in the first month.</li>
+    <li><span class="highlight">Reduced costs by 22%</span> ($45,000 annually) through automation and better vendor deals.</li>
+    <li>Received <span class="highlight">"Employee of the Year 2024"</span> for exceeding targets and mentoring juniors.</li>
+  </ul>
+
+  <h2>Other Notable Achievements</h2>
+  <ul>
+    <li>Improved customer satisfaction from 78% to 94% with a new feedback system.</li>
+    <li>Managed a $150k campaign delivering 3.2x ROI.</li>
+  </ul>
+
+  <p style="text-align:center; margin-top:40px;">
+    <a href="mailto:your.email@example.com">your.email@example.com</a> | 
+    <a href="https://linkedin.com/in/yourprofile">LinkedIn</a> | 
+    Phone: (123) 456-7890
+  </p>
+
+</body>
+</html>
